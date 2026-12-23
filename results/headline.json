@@ -1,0 +1,45 @@
+{
+ "frontier/dead/min_gap_at_2pct": null,
+ "frontier/kalman/min_gap_at_2pct": 6.06,
+ "frontier/bayes/min_gap_at_2pct": 6.08,
+ "slip/dead/min_gap_at_2pct": null,
+ "slip/kalman/min_gap_at_2pct": 7.35,
+ "slip/bayes/min_gap_at_2pct": 6.08,
+ "pit_outside_90pct_band(ideal 0.10)": {
+  "dead": 0.108,
+  "kalman": 0.255,
+  "bayes": 0.229
+ },
+ "pit_outside_90pct_band_map_error_removed": {
+  "kalman": 0.134,
+  "bayes": 0.107
+ },
+ "alpha_bayes_true_viol": [
+  0.202,
+  0.218,
+  0.214,
+  0.181,
+  0.176
+ ],
+ "alpha_bayes_believed_viol": [
+  0.013,
+  0.039,
+  0.087,
+  0.148,
+  0.18
+ ],
+ "alpha_bayes_handoffs": [
+  3.98,
+  3.09,
+  2.48,
+  0.87,
+  0.01
+ ],
+ "alpha_bayes_aborted": [
+  0.374,
+  0.288,
+  0.246,
+  0.089,
+  0.002
+ ]
+}
